@@ -1,5 +1,4 @@
-<h1 align="left">SLMaster Wiki</h1>
-
+**SLMaster Wiki**
 
 欢迎来到`SLMaster`的`Wiki`主页。
 

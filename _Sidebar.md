@@ -1,6 +1,6 @@
 **目录**
 
-- [软件使用指南]()
+- [软件使用指南](https://github.com/Practice3DVision/SLMaster/wiki/%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
   - [设备模块]()
   - [标定模块]()
   - [扫描模式模块]()

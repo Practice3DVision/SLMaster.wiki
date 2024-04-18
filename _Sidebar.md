@@ -4,7 +4,7 @@
   - [设备模块](https://github.com/Practice3DVision/SLMaster/wiki/%E8%AE%BE%E5%A4%87%E6%A8%A1%E5%9D%97)
   - [标定模块](https://github.com/Practice3DVision/SLMaster/wiki/%E6%A0%87%E5%AE%9A%E6%A8%A1%E5%9D%97)
   - [扫描模式模块](https://github.com/Practice3DVision/SLMaster/wiki/%E6%89%AB%E6%8F%8F%E6%A8%A1%E5%BC%8F%E6%A8%A1%E5%9D%97)
-  - [扫描模块]()
+  - [扫描模块](https://github.com/Practice3DVision/SLMaster/wiki/%E6%89%AB%E6%8F%8F%E6%A8%A1%E5%9D%97)
   - [后处理模块]()
   - [后处理输出模块]()
 - [算法使用指南]()

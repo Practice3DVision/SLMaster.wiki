@@ -2,7 +2,7 @@
 
 欢迎来到`SLMaster`的`Wiki`主页。
 
-该文档将介绍`SLMaster`的相关使用指南。
+该文档为`SLMaster`的相关使用指南。
 
 **目录**
 
